@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Event - Your Wedding, Your Way</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">One
+                <span>Event</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav d-flex align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="venue.html">Venue</a></li>
+                    <li class="nav-item"><a class="nav-link" href="suppliers.html">Suppliers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="media.html">Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Your Wedding,Your Way</h1>
+            <div class="search-bar">
+                <select class="form-select w-auto px-5">
+                    <option selected>Select Category</option>
+                    <option>Venue planners</option>
+                    <option> choreographers</option>
+                    <option> Makeup artist</option>
+                    <option>Bar Services</option>
+                </select>
+                <select class="form-select w-auto px-5">
+                    <option selected>Select Location</option>
+                    <option> Dubai</option>
+                    <option> Madurai</option>
+                    <option> Chennai</option>
+                    <option>Mumbai</option>
+                </select>
+                <button class="btn">Search button</button>
+
+            </div>
+        </div>
+    </section>
+    <!-- Browse By Category -->
+    <div class="container py-5">
+        <div class="mb-5 ">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2>Browse By Category</h2>
+                <a href="#" class="text-decoration-none">View All (10)</a>
+            </div>
+            <div class="row g-4" id="imageContainer">
+                <div class="col-md-3 col-6">
+                    <div class="category-card page page-1">
+                        <img src="images/image 1.png" alt="Destination Weddings">
+                        <div class="category-title">
+                            Destination Weddings
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="category-card page page-1">
+                        <img src="images/image 2 (1).png">
+                        <div class="category-title">
+                            Honeymoon & Travel Wedding
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="category-card page page-1">
+                        <img src="images/image 3.png">
+                        <div class="category-title">
+                            Videographers Wedding
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="category-card page page-1">
+                        <img src="images/party.jpg">
+                        <div class="category-title">
+                            Celebrant
+                        </div>
+                    </div>
+                </div>
+                <!-- page2 -->
+                <div class="col-md-3 category-card page page-2 d-none">
+                    <img src="images/party.jpg">
+                    <div class="category-title">Celebrant</div>
+                </div>
+                <div class="col-md-3 category-card page page-2 d-none">
+                    <img src="images/image 3.png">
+                    <div class="category-title">Videographers wedding</div>
+                </div>
+                <div class="col-md-3 category-card page page-2 d-none">
+                    <img src="images/image 2 (1).png">
+                    <div class="category-title">Honeymoon and travel wedding</div>
+                </div>
+                <div class="col-md-3 category-card page page-2 d-none">
+                    <img src="images/image 1.png">
+                    <div class="category-title">Destination Wedding</div>
+                </div>
+                <!-- page3 -->
+                <div class="col-md-3 category-card page page-3 d-none">
+                    <img src="images/image 1.png">
+                    <div class="category-title">Destination Wedding</div>
+                </div>
+                <div class="col-md-3 category-card page page-3 d-none">
+                    <img src="images/image 2 (1).png">
+                    <div class="category-title">Honeymoon and travel wedding</div>
+                </div>
+                <div class="col-md-3 category-card page page-3 d-none">
+                    <img src="images/party.jpg">
+                    <div class="category-title">Celebrant</div>
+                </div>
+                <div class="col-md-3 category-card page page-3 d-none">
+                    <img src="images/image 3.png">
+                    <div class="category-title">Videographers wedding</div>
+                </div>
+
+
+                <!-- Pagination -->
+                <nav class="mt-3 d-flex justify-content-center">
+                    <ul class="pagination">
+                        <li class="page-item"><a class="page-link" id="prevBtn">&laquo;</a></li>
+                        <li class="page-item active"><a class="page-link page-number" data-page="1">1</a></li>
+                        <li class="page-item"><a class="page-link page-number" data-page="2">2</a></li>
+                        <li class="page-item "><a class="page-link page-number" data-page="3">3</a></li>
+                        <li class="page-item"><a class="page-link page-number" id="nextBtn">&raquo;</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+
+            <!-- Popular Venue -->
+            <div class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2>Popular Venue</h2>
+                    <a href="#" class="text-decoration-none">View All (1000)</a>
+                </div>
+                <div class="row g-4" id="venueContainer">
+                    <div class="col-md-3 venue-card page page-1">
+                        <img src="images/party.jpg">
+                        <div class="venue-title">Celebrant</div>
+
+                    </div>
+                    <div class="col-md-3 venue-card page page-1">
+                        <img src="images/image 2 (1).png">
+                        <div class="venue-title">Makeup Artist</div>
+                    </div>
+                    <div class="col-md-3 venue-card page page-1">
+                        <img src="images/chair.jfif">
+                        <div class="venue-title">Wedding Venue</div>
+                    </div>
+                    <div class="col-md-3 venue-card page page-1">
+                        <img src="images/image 19 (1).png">
+                        <div class="venue-title">Decorators</div>
+                    </div>
+                  <!-- page-2 -->
+                      <div class="col-md-3 venue-card page page-2 d-none">
+                        <img src="images/chair.jfif">
+                        <div class="venue-title">Wedding venue</div>
+
+                    </div>
+                    <div class="col-md-3 venue-card page page-2 d-none">
+                        <img src="images/image 19 (1).png">
+                        <div class="venue-title">Decorators</div>
+                    </div>
+                    <div class="col-md-3 venue-card page page-2 d-none">
+                        <img src="images/image 2 (1).png">
+                        <div class="venue-title">Makeup Artist</div>
+                    </div>
+                    <div class="col-md-3 venue-card page page-2 d-none">
+                        <img src="images/party.jpg">
+                        <div class="venue-title">celebrant</div>
+                    </div>
+                     <!-- page-3 -->
+                       <div class="col-md-3 venue-card page page-3 d-none">
+                        <img src="images/image 2 (1).png">
+                        <div class="venue-title">Makeup Artist</div>
+                    </div>
+                     <div class="col-md-3 venue-card page page-3 d-none">
+                        <img src="images/image 19 (1).png">
+                        <div class="venue-title">Decorators</div>
+                    </div>
+                   
+
+                      <div class="col-md-3 venue-card page page-3 d-none">
+                        <img src="images/chair.jfif">
+                        <div class="venue-title">Wedding venue</div>
+
+                    </div>
+                   
+                    <div class="col-md-3 venue-card page page-3 d-none">
+                        <img src="images/party.jpg">
+                        <div class="venue-title">celebrant</div>
+                    </div>
+                    
+                <!-- Pagination -->
+                <nav class="mt-3 d-flex justify-content-center">
+                    <ul class="pagination">
+                        <li class="page-item"><a class="page-link" id="prevVenue">&laquo;</a></li>
+                        <li class="page-item active"><a class="page-link page-number" data-page="1">1</a></li>
+                        <li class="page-item"><a class="page-link page-number" data-page="2">2</a></li>
+                        <li class="page-item "><a class="page-link page-number" data-page="3">3</a></li>
+                        <li class="page-item"><a class="page-link page-number" id="nextVenue">&raquo;</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+
+               
+        <!-- dream card -->
+        <div class="dreams-card">
+            <img src="images/image 18 (1).png">
+            <div class="dreams-text">
+                <h4>Yours Dreams,our dreams...</h4>
+
+                <p>The "best wedding photography style is subjective and depends on the couple's preference</p>
+                <button class="btn">View</button>
+
+            </div>
+        </div>
+        <!-- FEATURED VIDEOS -->
+  <section class="featured-section container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Featured Videos</h4>
+      <a href="#" class="text-decoration-none">View All (50)</a>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/Rectangle 9.png" alt="Video">
+          <p>Wedding Video</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/picture1.jpg" alt="Video">
+          <p>Video</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/picture2.jpg" alt="Video">
+          <p>Video</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/picture3.jpg" alt="Video">
+          <p>Video</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/picture4.webp" alt="Video">
+          <p>afgg</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/Rectangle 9 (1).png" alt="Video">
+          <p>ghhhj</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/Rectangle 9 (2).png" alt="Video">
+          <p>ijjjkk</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="video-card">
+          <img src="images/Rectangle 9 (3).png" alt="Video">
+          <p>jijikk</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS CAROUSEL -->
+  <section class="review-section">
+    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="review-card">
+            <img src="images/women1.jpg" alt="Celin">
+            <h6>Celin</h6>
+            <p>Aihole is one of the least explored architectural treasures in Karnataka, offering a wedding experience like no other amidst ancient temples and carvings.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="review-card">
+            <img src="images/men.jpg" alt="John">
+            <h6>John</h6>
+            <p>Beautiful arrangements and seamless coordination. The team made our wedding day absolutely perfect!</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="review-card">
+            <img src="images/women2.jpg" alt="Angela">
+            <h6>Angela</h6>
+            <p>Wonderful experience! Loved the theme decorations and the attention to detail.</p>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-5">
+   
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <div class="footer-logo">One<span class="text-dark">Event</span></div>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2">
+          <h6>Venues</h6>
+          <ul>
+            <li><a href="#">Chennai</a></li>
+            <li><a href="#">Mumbai</a></li>
+            <li><a href="#">Dubai</a></li>
+            <li><a href="#">Delhi</a></li>
+            <li><a href="#">Madurai</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>Suppliers</h6>
+          <ul>
+            <li><a href="#">Photographers</a></li>
+            <li><a href="#">Decorators</a></li>
+            <li><a href="#">Makeup Artists</a></li>
+            <li><a href="#">Designers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>Quick Links</h6>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 newsletter">
+          <h6>Newsletter</h6>
+          <p>Subscribe to get latest media updates</p>
+          <!-- <button>Live Chat</button> -->
+           <button class="btn btn-light">
+            <a href="live.html" class="text-dark text-decoration-none">Live Chat</a>
+           </button>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 small text-muted">
+        Made with love by <a href="#" class="text-decoration-none text-dark">thereeation.design</a>
+      </div>
+    
+  </footer>
+
+ 
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            const totalPage = 3;
+            let currentPage = 1;
+
+            function showPage(page) {
+                document.querySelectorAll('.page').forEach(p => p.classList.add('d-none'));
+                document.querySelectorAll(`.page-${page}`).forEach(p => p.classList.remove('d-none'));
+
+                document.querySelectorAll('.page-item').forEach(i => i.classList.remove('active'));
+                document.querySelector(`.page-number[data-page="${page}"]`).parentElement.classList.add('active');
+            }
+
+            document.querySelectorAll('.page-number').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    currentPage = parseInt(btn.getAttribute('data-page'));
+                    showPage(currentPage);
+                });
+            });
+
+            document.getElementById('prevBtn').addEventListener('click', () => {
+                if (currentPage > 1) currentPage--;
+                showPage(currentPage);
+            });
+
+            document.getElementById('nextBtn').addEventListener('click', () => {
+                if (currentPage < totalPages) currentPage++;
+                showPage(currentPage);
+            });
+        </script>
+        <script>
+    const totalVenuePages = 3;
+    let currentVenuePage = 1;
+
+    function showVenuePage(page) {
+      // Hide all
+      document.querySelectorAll('.page').forEach(p => p.classList.add('d-none'));
+      // Show selected
+      document.querySelectorAll(`.page-${page}`).forEach(p => p.classList.remove('d-none'));
+      // Active state for pagination
+      document.querySelectorAll('.page-item').forEach(i => i.classList.remove('active'));
+      document.querySelector(`.page-number[data-page="${page}"]`).parentElement.classList.add('active');
+    }
+
+    // Number clicks
+    document.querySelectorAll('.page-number').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentVenuePage = parseInt(btn.getAttribute('data-page'));
+        showVenuePage(currentVenuePage);
+      });
+    });
+
+    // Prev button
+    document.getElementById('prevVenue').addEventListener('click', () => {
+      if (currentVenuePage > 1) currentVenuePage--;
+      showVenuePage(currentVenuePage);
+    });
+
+    // Next button
+    document.getElementById('nextVenue').addEventListener('click', () => {
+      if (currentVenuePage < totalVenuePages) currentVenuePage++;
+      showVenuePage(currentVenuePage);
+    });
+  </script>
+
+
+</body>
+
+</html>

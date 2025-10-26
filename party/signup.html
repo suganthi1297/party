@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Event - Your Wedding, Your Way</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<style>
+    /* Reset & Base Styles */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Poppins", sans-serif;
+    }
+
+    .navbar-brand {
+        font-family: 'Brush Script MT', cursive;
+        font-size: 3rem;
+        color: #b74ed0;
+    }
+
+    .navbar-brand span {
+        color: #000;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 2rem;
+    }
+
+    /* --- Footer --- */
+    footer {
+        background-color: #f8f9fa;
+        padding: 50px 20px;
+        margin-top: 60px;
+    }
+
+    footer h6 {
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    footer ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    footer ul li {
+        margin-bottom: 8px;
+    }
+
+    footer ul li a {
+        color: #333;
+        text-decoration: none;
+        font-size: 15px;
+    }
+
+    footer ul li a:hover {
+        color: #000;
+    }
+
+    .footer-logo {
+        font-size: 30px;
+        font-weight: 600;
+        color: #d63384;
+    }
+
+    .social-icons a {
+        margin-right: 10px;
+        font-size: 18px;
+        color: #000;
+        text-decoration: none;
+    }
+
+    .social-icons a:hover {
+        color: #d63384;
+    }
+
+    .newsletter button {
+        border: none;
+        background: #000;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    .newsletter button:hover {
+        background: #d63384;
+    }
+      .signup-container {
+            display: flex;
+            height: 100vh;
+            align-items: stretch;
+        }
+
+        .left-section {
+            flex: 1;
+            background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .left-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.3);
+            z-index: 1;
+        }
+
+        .left-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .gradient-text {
+            font-size: 5.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            background: linear-gradient(90deg, #00bcd4, #2196f3, #3f51b5, #9c27b0, #e91e63);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+        }
+
+        .gradient-text .line1 {
+            background: linear-gradient(90deg, #00bcd4, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text .line2 {
+            background: linear-gradient(90deg, #1565c0, #00bcd4, #3f51b5, #9c27b0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text .line3 {
+            background: linear-gradient(90deg, #1976d2, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .right-section {
+            flex: 1;
+            background-color: #8b8b8b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+        }
+
+        .signup-form-container {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .signup-header {
+            margin-bottom: 40px;
+        }
+
+        .signup-header h2 {
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .signup-header p {
+            color: #e0e0e0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            color: white;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-bottom-color: rgba(255,255,255,0.7);
+        }
+
+        .signup-btn {
+            width: 100%;
+            padding: 15px;
+            background-color: white;
+            color: #333;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 40px;
+            margin-bottom: 25px;
+        }
+
+        .signup-btn:hover {
+            background-color: #f0f0f0;
+        }
+
+        .login-link {
+            text-align: center;
+            color: #e0e0e0;
+            font-size: 0.95rem;
+        }
+
+        .login-link a {
+            color: #64b5f6;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .login-link a:hover {
+            color: #90caf9;
+        }
+
+        @media (max-width: 992px) {
+            .signup-container {
+                flex-direction: column;
+            }
+
+            .left-section {
+                flex: 0 0 300px;
+            }
+
+            .gradient-text {
+                font-size: 3.5rem;
+            }
+
+            .right-section {
+                flex: 1;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .right-section {
+                padding: 30px;
+            }
+
+            .signup-header h2 {
+                font-size: 2rem;
+            }
+
+            .gradient-text {
+                font-size: 2.5rem;
+            }
+        }
+</style>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">One
+                <span>Event</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav d-flex align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="venue.html">Venue</a></li>
+                    <li class="nav-item"><a class="nav-link" href="suppliers.html">Suppliers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="media.html">Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+     <div class="signup-container">
+        <!-- Left Section with Image and Gradient Text -->
+        <div class="left-section">
+            <div class="left-content">
+                <div class="gradient-text">
+                    <div class="line1">We bring</div>
+                    <div class="line2">dream weddings</div>
+                    <div class="line3">to life!</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Section with Sign Up Form -->
+        <div class="right-section">
+            <div class="signup-form-container">
+                <div class="signup-header">
+                    <h2>Sign Up</h2>
+                    <p>Welcome to One Event, we hope your stay with us feel as bright as the morning sun.</p>
+                </div>
+
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" placeholder="Password" required>
+                    </div>
+
+                    <button type="submit" class="signup-btn">Sign Up</button>
+
+                    <div class="login-link">
+                        Already have an account? <a href="#">Login</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="mt-5">
+
+        <div class="row gy-4">
+            <div class="col-md-3">
+                <div class="footer-logo">One<span class="text-dark">Event</span></div>
+                <div class="social-icons mt-3">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <h6>Venues</h6>
+                <ul>
+                    <li><a href="#">Chennai</a></li>
+                    <li><a href="#">Mumbai</a></li>
+                    <li><a href="#">Dubai</a></li>
+                    <li><a href="#">Delhi</a></li>
+                    <li><a href="#">Madurai</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h6>Suppliers</h6>
+                <ul>
+                    <li><a href="#">Photographers</a></li>
+                    <li><a href="#">Decorators</a></li>
+                    <li><a href="#">Makeup Artists</a></li>
+                    <li><a href="#">Designers</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h6>Quick Links</h6>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 newsletter">
+                <h6>Newsletter</h6>
+                <p>Subscribe to get latest media updates</p>
+                <!-- <button>Live Chat</button> -->
+                <button class="btn btn-light">
+                    <a href="live.html" class="text-light text-decoration-none">Live Chat</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="text-center mt-4 small text-muted">
+            Made with love by <a href="#" class="text-decoration-none text-dark">thereeation.design</a>
+        </div>
+
+    </footer>
+</body>
+
+</html>
